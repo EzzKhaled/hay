@@ -1,0 +1,11 @@
+# build output
+/bin/
+*.test
+*.out
+# local data and test results
+/data/
+result.json
+# editors / OS
+.idea/
+.vscode/
+.DS_Store
